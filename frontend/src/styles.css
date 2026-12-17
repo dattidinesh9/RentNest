@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #17243a; background: #f5f7fb; font-synthesis: none; text-rendering: optimizeLegibility; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+.heading-font { font-family: 'Manrope', sans-serif; }
+.sidebar-link { transition: color .18s ease, background .18s ease, transform .18s ease; }
+.sidebar-link:hover { transform: translateX(2px); }
+.panel { border: 1px solid #e8edf4; background: white; border-radius: 18px; box-shadow: 0 8px 26px rgba(24,45,80,.045); }
+.field { width: 100%; border: 1px solid #e0e6ef; border-radius: 11px; background: white; padding: 11px 13px; color: #17243a; outline: none; transition: border .2s, box-shadow .2s; }
+.field:focus { border-color: #4389e8; box-shadow: 0 0 0 3px rgba(67,137,232,.12); }
+.btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border-radius: 11px; background: #12233f; padding: 10px 15px; color: white; font-weight: 600; transition: background .2s, transform .2s; }
+.btn-primary:hover { background: #1d385e; transform: translateY(-1px); }
+.btn-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1px solid #dfe6f0; border-radius: 11px; background: white; padding: 9px 13px; color: #34445c; font-weight: 600; transition: background .2s; }
+.btn-secondary:hover { background: #f7f9fc; }
+.btn-danger { display: inline-flex; align-items: center; gap: 7px; border-radius: 10px; background: #fff1f0; padding: 8px 11px; color: #c64035; font-weight: 600; }
+.status-pill { display: inline-flex; align-items: center; border-radius: 999px; padding: 5px 10px; text-transform: capitalize; font-size: 12px; font-weight: 700; }
+.status-approved, .status-accepted { background: #e8f7ef; color: #218255; }
+.status-pending { background: #fff5dc; color: #a87506; }
+.status-rejected, .status-closed { background: #ffedeb; color: #bd4d42; }
+.status-open { background: #eaf2ff; color: #356bc4; }
+.skeleton { border-radius: 8px; background: linear-gradient(90deg,#eef1f6 25%,#f7f8fb 37%,#eef1f6 63%); background-size: 400% 100%; animation: shimmer 1.4s ease infinite; }
+@keyframes shimmer { 0% { background-position: 100% 0; } 100% { background-position: 0 0; } }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+.animate-rise { animation: rise .35s ease both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
